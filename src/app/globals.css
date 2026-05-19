@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Brand */
+  --tayah-red: #8A2A2B;
+  --tayah-red-dark: #6E2122;
+  --tayah-red-light: #A8383A;
+
+  /* Backgrounds (menta — nicho Reembolso Fora da Rede) */
+  --tayah-cream: #F1F8F4;
+  --tayah-cream-deep: #D4EDDA;
+  --tayah-cream-soft: #E8F4ED;
+  --tayah-white: #FFFFFF;
+
+  /* Texts */
+  --tayah-text-strong: #1A1A1A;
+  --tayah-text-muted: #666666;
+  --tayah-text-value: #2E7D32;
+
+  /* Borders */
+  --tayah-border-soft: #DCEDE0;
+  --tayah-border-card: #DCEDE0;
+
+  /* Accents */
+  --tayah-green: #2E7D32;
+  --tayah-orange: #D97706;
+
+  /* Cenário accents (resultado) */
+  --tayah-cenario-a: #B0BEC5;
+  --tayah-cenario-b: #2E7D32;
+  --tayah-cenario-c: #C62828;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--tayah-cream);
+  color: var(--tayah-text-strong);
+  font-family: var(--font-lato), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+::selection {
+  background-color: var(--tayah-red);
+  color: var(--tayah-white);
+}
+
+@layer components {
+  .container-tayah {
+    @apply mx-auto w-full max-w-6xl px-6 md:px-10;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-tayah-red px-7 py-4 font-sans text-sm font-semibold uppercase tracking-widest text-tayah-white transition-all duration-300 hover:bg-tayah-red-dark hover:translate-y-[-1px] focus:outline-none focus:ring-2 focus:ring-tayah-red focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border-2 border-tayah-red bg-transparent px-7 py-4 font-sans text-sm font-semibold uppercase tracking-widest text-tayah-red transition-all duration-300 hover:bg-tayah-red hover:text-tayah-white;
+  }
+
+  .eyebrow {
+    @apply font-sans text-xs font-semibold uppercase tracking-widest text-tayah-red;
+  }
+}
